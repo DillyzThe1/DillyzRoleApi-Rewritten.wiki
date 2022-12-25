@@ -8,7 +8,7 @@
 ## Summary
 In this tutorial you will create a .NET class library containing a custom made Jester, Sheriff, & Detective role.
 
-Yes, this is going to be a total recreation of the ClassicRolePackage found in your installed `DillyzRoleApi_2.x.x_BepInExBundle.zip`'s plugins.
+Yes, this is going to be a total recreation of the `ClassicRolePackage.dll` found in your installed [[`DillyzRoleApi_2.x.x_BepInExBundle.zip`](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/releases/download/2.0.0/DillyzRoleApi_2.0.0_BepInExBundle.zip)'s plugins.
 
 ## Requirements
 You will need the following to modify the game using this API:
@@ -23,7 +23,7 @@ Alright, in order to prepare Among Us to be modded, you first need to load my mo
 
 Find the installation folder of Among Us, then duplicate and name it something like `Among Us - DRAPI Modding`.
 
-Head over to the Releases tab and download `DillyzRoleApi_2.x.x_BepInExBundle.zip`. Once you've done that, you must extract the ZIP and put the files inside of the clone of your Among Us install.
+Head over to the Releases tab and download [`DillyzRoleApi_2.x.x_BepInExBundle.zip`](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/releases/download/2.0.0/DillyzRoleApi_2.0.0_BepInExBundle.zip). Once you've done that, you must extract the ZIP and put the files inside of the clone of your Among Us install.
 
 Boot up the game for the first time.
 
