@@ -25,7 +25,7 @@ DillyzUtil.createRole("Jester", "Get voted out to win."); // this is gonna error
 Great! Now we just need to select the next two options: `bool nameColor` & `bool nameColorPublic`.<br>
 I want the Jester's name color to change on the UI from white to purple, but I only want the jester to see it
 ```cs
-DillyzUtil.createRole("Jester", "Get voted out to win.", true, false); // this is gonna error until we put all of the arguments.
+DillyzUtil.createRole("Jester", "Get voted out to win.", true, false);
 ```
 Perfect! Now let's make a color.<br>
 Before the function call, I'm going to add a Color32 variable called `jesterColor` & I'm going to use it.<br>
@@ -33,7 +33,7 @@ The color arguments must be in the order of red, green, blue, & alpha, so I'll p
 Now let's pass it as an argument.
 ```cs
 Color32 jesterColor = new Color32(90, 50, 200, 255);
-DillyzUtil.createRole("Jester", "Get voted out to win.", true, false, jesterColor); // this is gonna error until we put all of the arguments.
+DillyzUtil.createRole("Jester", "Get voted out to win.", true, false, jesterColor);
 ```
 Now for some team arguments: `bool canSeeTeam` & `CustomRoleSide side`.<br>
 `canSeeTeam` means that the team they're on can see each other and know who they are. I'll just set this to false for the reasons below.<br>
@@ -43,7 +43,7 @@ Impostor/Crewmate means they work on that side of the ship, while `Independent` 
 Even if there are multiple Jesters, I do not wish for them to work together. I will use `LoneWolf`.
 ```cs
 Color32 jesterColor = new Color32(90, 50, 200, 255);
-DillyzUtil.createRole("Jester", "Get voted out to win.", true, false, jesterColor, false, CustomRoleSide.LoneWolf); // you get the idea.
+DillyzUtil.createRole("Jester", "Get voted out to win.", true, false, jesterColor, false, CustomRoleSide.LoneWolf);
 ```
 We're almost there! Two more abilities, though: `VentPrivilege ventPrivilege` & `bool canKill`.<br>
 A [`VentPrivilege`](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/blob/main/CustomRole.cs#L183) is the access to a vent oneself is allowed.<br>
