@@ -3,6 +3,7 @@
 [Home](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki)
 ## Tutorial
 [The Basics](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/The-Basics)
+[Lesson: Jester Role](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Lesson:-Jester-Role)
 ## API Docs
 [DillyzUtil](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/DillyzUtil)
 ## Other Links
