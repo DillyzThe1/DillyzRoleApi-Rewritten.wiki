@@ -1,5 +1,5 @@
 # Code Samples
-*NOTE: These code samples are intended to be modified. They may not work as intended.*
+*NOTE: These code samples are intended to be modified. They may not work as intended until said action is done.*
 
 ## Summary
 This is a page in which you can find examples of custom Code Samples made to recreate certain aspects or functions.<br>
