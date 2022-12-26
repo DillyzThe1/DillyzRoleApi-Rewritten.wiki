@@ -9,8 +9,8 @@ To begin, first make sure you've read and followed [the basic setup instructions
 
 #### Creating The Jester Role
 First, we need to create role to load it. **_<sub><sup><s>(no, really?!)</s></sup></sub>_**<br>
-We should look at the [`DillyUtil`](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Class:-DillyzUtil) class, which contains a lot of useful functionality.<br>
-What we need is the function `DillyUtil.createRole(String name, String subtext, bool nameColor, bool nameColorPublic, Color32 roleColor, bool canSeeTeam, CustomRoleSide side, VentPrivilege ventPrivilege, bool canKill, bool showEjectText)`, which will automatically inject the role for us and make it compatible with other DillyzRoleApi roles.<br>
+We should look at the [`DillyzUtil`](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Class:-DillyzUtil) class, which contains a lot of useful functionality.<br>
+What we need is the function `DillyzUtil.createRole(String name, String subtext, bool nameColor, bool nameColorPublic, Color32 roleColor, bool canSeeTeam, CustomRoleSide side, VentPrivilege ventPrivilege, bool canKill, bool showEjectText)`, which will automatically inject the role for us and make it compatible with other DillyzRoleApi roles.<br>
 
 First, let's add an empty call 2 lines below `Log.LogInfo("The role package has loaded!");`.<br>
 ```cs
