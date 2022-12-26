@@ -27,7 +27,7 @@ Boot up the game for the first time.
 
 Locate the `BepInEx/plugins` folder now in the game and locate my `ClassicRolePackage.dll`. You should either remove it or store it elsewhere, as it will get in the way of what we're doing.
 
-## S1 - Setup
+## Setup
 #### Create Project
 First off, open VS2022 and hit `Create a new project`.<br>
 Now you need to create a Class Library, however...<br>
