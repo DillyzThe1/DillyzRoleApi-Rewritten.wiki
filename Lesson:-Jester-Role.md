@@ -60,8 +60,12 @@ When the Jester is ejected, I do actually want it to say `Player was The Jester`
 Color32 jesterColor = new Color32(90, 50, 200, 255);
 DillyzUtil.createRole("Jester", "Get voted out to win.", true, false, jesterColor, false, CustomRoleSide.LoneWolf, VentPrivilege.None, false, true);
 ```
-
-*TODO*
+You may notice that the grammar is a little off, so here's a fixed variant!<br>
+```cs
+Color32 jesterColor = new Color32(90, 50, 200, 255);
+CustomRole jesterRole = DillyzUtil.createRole("Jester", "Get voted out to win.", true, false, jesterColor, false, CustomRoleSide.LoneWolf, VentPrivilege.None, false, true);
+jesterRole.a_or_an = "a";
+```
 
 #### Making the Jester win
 *TODO: Role winning instructions here.*
