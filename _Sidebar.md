@@ -11,7 +11,7 @@
 [Crewmate Role](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Code-Samples#crewmate-role)<br>
 [Custom GameObject](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Code-Samples#custom-gameobject)
 ## API Docs
-[Changelog](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Changelog)
+[Changelog](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Changelog)<br>
 [Class: DillyzUtil](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/wiki/Class:-DillyzUtil)
 ## Other Links
 [Discord](https://discord.gg/49NFTwcYgZ)
