@@ -4,7 +4,7 @@
 
 # The Basics
 ## Summary
-In this tutorial you will create a .NET class library containing a custom made Jester, Sheriff, & Detective role.
+In this tutorial you will create a .NET class library containing the basic loading functions of an Among Us mod.
 
 Yes, this is going to be a total recreation of the `ClassicRolePackage.dll` found in your installed [`DillyzRoleApi_2.x.x_BepInExBundle.zip`](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/releases/download/2.0.0/DillyzRoleApi_2.0.0_BepInExBundle.zip)'s plugins.
 
