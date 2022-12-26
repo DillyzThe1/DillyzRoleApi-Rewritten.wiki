@@ -46,5 +46,5 @@ GameObject customObject = new GameObject(); // [1]
 customObject.name = "goober";
 customObject.transform.position = PlayerControl.LocalPlayer.transform.position; // [2]
 SpriteRenderer sprrend = customObject.AddComponent<SpriteRenderer>(); // [3]
-sprrend.sprite = DillyzUtil.getSprite(System.Reflection.Assembly.GetExecutingAssembly(), "ExampleRolePack.goober.png");
+sprrend.sprite = DillyzUtil.getSprite(System.Reflection.Assembly.GetExecutingAssembly(), "ExampleRolePack.goober.png"); // [4]
 ```
