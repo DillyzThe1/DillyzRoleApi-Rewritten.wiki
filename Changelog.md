@@ -15,6 +15,6 @@
 - Custom buttons are no longer all always available in FreePlay, as now you can select custom roles anyway.
 - Both target buttons and non-target buttons prevent usage while inside of a ventilation system.
 - `DillyzUtil.GetAllOfRole()` now exists. It gets all players with a role name.
-- Exiles now do base game roles. (Excluding Crewmates)
+- Exile messages now do base game roles. (Excluding Crewmates)
 ## v2.0.0
 - Initial Release
