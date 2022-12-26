@@ -45,7 +45,7 @@ Now you should be able to see the references pop up!<br>
 <br>
 ([click here](https://github.com/DillyzThe1/DillyzRoleApi-Rewritten/blob/main/docs/list%20of%20imported%20libraries.txt) for an entire list of imported libs)
 
-### ExampleRPMain Setup
+#### ExampleRPMain Setup
 First, type `using HarmonyLib;` at the top of your file, alongside `using BepInEx;`,`using BepInEx.IL2CPP;`, & `using DillyzRoleApi_Rewritten;`.<br>
 After that, got to the line `public class ExampleRPMain` and type ` : BasePlugin` after such. This extends a basic BepInEx plugin.<br>
 <br>
@@ -79,7 +79,8 @@ namespace ExampleRolePackage
 }
 ```
 Now hit `Build > Build Solution` at the top of your screen to check if it compiles!
-### Among Us Auto-Launching
+
+#### Among Us Auto-Launching
 Make sure you have an environment variable set as `AmongUsModDir` pointing to your Among Us Directory.<br>
 [[Windows]](https://docs.oracle.com/en/database/oracle/machine-learning/oml4r/1.5.1/oread/creating-and-modifying-environment-variables-on-windows.html) 
 [[Linux]](https://www.google.com/search?q=Set+environment+variable+Linux+terminal) 
@@ -96,7 +97,7 @@ start "Among Us" "%AmongUsModDir%/Among Us.exe"
 Restart Visual Studio 2022.<br>
 Build your mod again and the game should open!
 
-### Enabling Console
+#### Enabling Console
 In order to verify that your mod is loading, we may need to check a console.<br>
 Navigate to your Among Us clone's folder and go to `BepInEx/config`.<br>
 Open `BepInEx.cfg` in a text editor and enable the console. Typically, this should be on line 85.<br>
