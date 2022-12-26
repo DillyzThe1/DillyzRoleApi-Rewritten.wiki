@@ -66,6 +66,7 @@ Color32 jesterColor = new Color32(90, 50, 200, 255);
 CustomRole jesterRole = DillyzUtil.createRole("Jester", "Get voted out to win.", true, false, jesterColor, false, CustomRoleSide.LoneWolf, VentPrivilege.None, false, true);
 jesterRole.a_or_an = "a";
 ```
+You may now hit `Build` > `Build Solution` and test out your gameplay!
 
 ## Making the Jester win
 *TODO: Role winning instructions here.*
