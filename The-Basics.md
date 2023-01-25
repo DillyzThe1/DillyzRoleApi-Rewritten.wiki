@@ -1,4 +1,4 @@
-*Warning: This tutorial was written for a Windows 10 user who has among us on Steam! You'll be able to mod with other desktop builds, but I may need testing done from volunteers!*
+*Warning: This tutorial was written for a Windows 10 user who has Among Us on Steam! You'll be able to mod with other desktop builds, but I may need testing done from volunteers!*
 
 # The Basics
 ## Summary
